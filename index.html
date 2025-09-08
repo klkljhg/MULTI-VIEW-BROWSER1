@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-View Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Multi-View Browser</h1>
+        <div class="controls">
+            <input type="text" id="urlInput" placeholder="Enter URL" value="https://www.google.com">
+            <button id="addTab">Add View</button>
+            <button id="goButton">Go</button>
+        </div>
+    </div>
+    <div class="browser-container" id="browserContainer">
+        <!-- Initial browser view -->
+        <div class="browser-view">
+            <div class="view-header">
+                <input type="text" class="view-url" value="https://www.google.com">
+                <button class="view-go">Go</button>
+                <button class="close-view">X</button>
+            </div>
+            <iframe src="https://www.google.com"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
